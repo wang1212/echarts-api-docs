@@ -7,7 +7,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const config = {
   title: 'Apache ECharts APIs Guide',
   tagline: '深入理解 ECharts、ZRender',
-  url: 'https://wang1212.github.io/',
+  url: 'https://wang1212.dev/',
   baseUrl: '/echarts-api-docs/',
   favicon: 'img/favicon.png',
 
