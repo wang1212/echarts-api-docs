@@ -1,3 +1,7 @@
+---
+description: ECharts 实例的实用方法与官方文档未提及的 APIs 示例。
+---
+
 # ECharts 实例
 
 ## 移动端交互实现取消光标的效果

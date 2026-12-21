@@ -1,6 +1,6 @@
 ---
 title: 概述
-description: About ZRender
+description: ZRender 官方文档未更新或未提及的 APIs 记录。
 ---
 
 # ZRender

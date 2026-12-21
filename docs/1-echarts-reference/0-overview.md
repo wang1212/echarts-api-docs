@@ -1,6 +1,6 @@
 ---
 title: 概述
-description: About ECharts
+description: ECharts 官方文档未提及但可安全使用的 APIs 记录。
 ---
 
 # ECharts

@@ -1,3 +1,7 @@
+---
+description: ECharts 与 ZRender 官方参考资料与学习入口。
+---
+
 # 开始学习
 
 以下是一些官方的参考资料：

@@ -21,6 +21,20 @@ const config = {
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
 
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: { name: 'author', content: '不如怀念' },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'keywords',
+        content: 'ECharts, ZRender, API 文档, 数据可视化, 源码分析, 插件开发',
+      },
+    },
+  ],
+
   // Even if you don't use internalization, you can use this field to set useful
   // metadata like html lang. For example, if your site is Chinese, you may want
   // to replace "en" with "zh-Hans".
@@ -164,7 +178,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} 不如怀念`,
       },
       prism: {
         theme: prismThemes.github,

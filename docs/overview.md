@@ -1,6 +1,7 @@
 ---
 title: 项目概述
 sidebar_position: 1
+description: 记录 ECharts 与 ZRender 官方文档未覆盖但可安全使用的 APIs 与扩展实践。
 ---
 
 # 概述

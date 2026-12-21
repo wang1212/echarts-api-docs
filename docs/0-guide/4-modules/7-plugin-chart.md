@@ -1,3 +1,7 @@
+---
+description: 为 ECharts 新增图表类型插件的开发指南。
+---
+
 # 图表插件
 
 > WIP

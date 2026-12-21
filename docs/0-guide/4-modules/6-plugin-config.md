@@ -1,3 +1,7 @@
+---
+description: 基于 ECharts 现有实现开发功能扩展的方法。
+---
+
 # 功能扩展
 
 > WIP

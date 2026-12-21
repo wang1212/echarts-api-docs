@@ -32,8 +32,8 @@ export default function Home(): JSX.Element {
 
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />"
+      title="首页"
+      description="深入理解 ECharts、ZRender 的架构、源码与官方文档未覆盖的 APIs，包含定制化开发与插件扩展实践。"
     >
       <HomepageHeader />
       <main>

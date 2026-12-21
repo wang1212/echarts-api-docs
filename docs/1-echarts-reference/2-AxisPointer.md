@@ -1,3 +1,7 @@
+---
+description: ECharts AxisPointer 组件的 API 用法与示例。
+---
+
 # AxisPointer
 
 ## 利用 API 显示 `AxisPointer`
